@@ -28,7 +28,7 @@
 </p>
 
 <!-- shared:bio -->
-Electrical power engineer with experience in transformer commissioning tests, equipment modelling, reactive-power compensation and ETAP studies for industrial and PV projects. Researcher at MPEI and Assistant Lecturer at Tanta University, pursuing a PhD with completion expected in December 2026. Also contributes to utility equipment specifications and develops power-system analysis software in Julia and Python.
+Electrical power engineer with experience in transformer commissioning tests, equipment modelling, reactive-power compensation and ETAP studies for industrial and PV projects. Researcher at MPEI and Assistant Lecturer at Tanta University. Defended his PhD dissertation at MPEI on 25 December 2026. Also contributes to utility equipment specifications and develops power-system analysis software in Julia and Python.
 <!-- /shared:bio -->
 
 **Explore:** [Projects](#projects) · [Engineering experience](#engineering-experience) · [Tools](#tools) · [Education](#education) · [Research & community](#research--community)
@@ -126,16 +126,18 @@ timeline
     2019 : MSc completed : Assistant Lecturer, Tanta University
     2023 : Researcher, MPEI
     2024 : Independent ETAP studies
-    2026 : AIMORA development and Power Consult collaboration : PhD in progress, expected December
+    2026 : AIMORA development and Power Consult collaboration
+    25 Dec 2026 : PhD dissertation defended at MPEI
+    26 Dec 2026 : English dissertation published on Zenodo
 ```
 
-**Tanta University:** BSc **2014** · MSc **2019** &nbsp; | &nbsp; **MPEI:** PhD in progress, expected **December 2026**
+**Tanta University:** BSc **2014** · MSc **2019** &nbsp; | &nbsp; **MPEI:** PhD dissertation defended **25 December 2026**
 
 <details>
 <summary><strong>Expand degrees, supervisors and appointment dates</strong></summary>
 
 <!-- shared:education -->
-**PhD studies in Electrical Engineering — MPEI, Russia** | In progress; expected December 2026
+**PhD studies in Electrical Engineering — MPEI, Russia** | Defended 25 December 2026
 
 Research: managing operating conditions in distribution networks with unbalanced loads using shunt regulation devices. Supervisor: Prof. Dmitry I. Panfilov.
 
