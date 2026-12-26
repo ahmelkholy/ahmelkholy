@@ -156,6 +156,12 @@ Tutorials, laboratory teaching, assessment and student project supervision. Prev
 
 ## Research & community
 
+**[Methods for Controlling Distribution Networks with Unbalanced Loads Using Shunt Compensation](https://doi.org/10.5281/zenodo.24875202)**
+
+MPEI dissertation · English pre-defence edition · Zenodo, 26 December 2026
+
+I studied how redistributing active power among phases and supplying reactive power locally affect losses and voltage unbalance. I also modelled coordinated control of two devices on a modified IEEE 13-node feeder.
+
 <!-- shared:links -->
 [Website](https://ahmelkholy.github.io/) | [LinkedIn](https://www.linkedin.com/in/ahmelkholy/) | [Google Scholar](https://scholar.google.com/citations?user=KbZs8_AAAAAJ&hl=en) | [GitHub](https://github.com/ahmelkholy) | [YouTube](https://www.youtube.com/@ahmelkholy)
 <!-- /shared:links -->
